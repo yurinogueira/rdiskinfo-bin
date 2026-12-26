@@ -20,7 +20,7 @@ Este pacote utiliza o artefato oficial publicado nas releases do GitHub (`rdiski
 
 ### Dependências
 
-- **Obrigatórias (`depends`)**: `smartmontools`, `util-linux` (`lsblk`), `polkit` (`pkexec`), `fontconfig`, `libglvnd`, `libxkbcommon`, `hicolor-icon-theme`, `gcc-libs`, `glibc`.
+- **Obrigatórias (`depends`)**: `smartmontools`, `util-linux` (`lsblk`), `polkit` (`pkexec`), `fontconfig`, `libglvnd`, `libxkbcommon`, `hicolor-icon-theme`, `libgcc`, `glibc`.
 - **Opcionais (`optdepends`)**: `wayland`, `libx11`, `libxcursor`, `libxi`, `libxkbcommon-x11`, `xdg-desktop-portal` (diálogos nativos de arquivo), `zenity` (fallback de diálogos).
 
 ---
@@ -70,4 +70,4 @@ AUR binary package for **[RDiskInfo](https://github.com/yurinogueira/RDiskInfo)*
 
 - Installs `/usr/bin/rdiskinfo`, desktop entry (`/usr/share/applications/rdiskinfo.desktop`), 512x512 PNG application icon (`hicolor` and `pixmaps`), Polkit policy (`/usr/share/polkit-1/actions/io.github.yurinogueira.rdiskinfo.policy`), documentation, and the `GPL-3.0-or-later` license.
 - Provides and conflicts with `rdiskinfo`.
-- Depends on `smartmontools`, `util-linux`, `polkit`, `fontconfig`, `libglvnd`, `libxkbcommon`, `hicolor-icon-theme`, `gcc-libs`, and `glibc`.
+- Depends on `smartmontools`, `util-linux`, `polkit`, `fontconfig`, `libglvnd`, `libxkbcommon`, `hicolor-icon-theme`, `libgcc`, and `glibc`.
